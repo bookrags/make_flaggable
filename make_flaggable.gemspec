@@ -8,19 +8,19 @@ Gem::Specification.new do |s|
   s.authors     = ["Kai Schlamp"]
   s.email       = ["schlamp@gmx.de"]
   s.homepage    = "http://github.com/medihack/make_flaggable"
-  s.summary     = "Rails 3 flagging extension"
-  s.description = "A user-centric flagging extension for Rails 3 applications."
+  s.summary     = "Rails 7 flagging extension"
+  s.description = "A user-centric flagging extension for Rails 7 applications."
 
-  s.required_rubygems_version = ">= 1.3.6"
+  s.required_rubygems_version = ">= 3.3.7"
   s.rubyforge_project         = "make_flaggable"
 
-  s.add_dependency "activerecord", ">= 3.0"
+  s.add_dependency "activerecord", "< 8.0.0"
   s.add_development_dependency "bundler", ">= 1.0.0"
-  s.add_development_dependency "rspec", "~>2.14.0"
-  s.add_development_dependency "database_cleaner", "1.0.1"
-  s.add_development_dependency "generator_spec", "~> 0.9.0"
-  s.add_development_dependency "rake", ">= 0.9.2"
-  s.add_development_dependency "appraisal"
+  s.add_development_dependency "rspec", "~>3.13.2"
+  s.add_development_dependency "database_cleaner", "2.1.0"
+  s.add_development_dependency "generator_spec", "~> 0.10.0"
+  s.add_development_dependency "rake", ">= 13.3.1"
+  s.add_development_dependency "appraisal", "~> 2.5"
 
   s.files        = `git ls-files`.split("\n")
   s.executables  = `git ls-files`.split("\n").map{|f| f =~ /^bin\/(.*)/ ? $1 : nil}.compact

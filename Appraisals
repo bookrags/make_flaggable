@@ -25,3 +25,10 @@ appraise "rails_4_0" do
   gem 'sqlite3', :platforms => :ruby
   gem 'database_cleaner', '1.0.1'
 end
+
+appraise "rails_7_2_3" do
+  gem "activerecord", "~> 7.2.3"
+  gem "activerecord-jdbcsqlite3-adapter", '72.1', :platforms=>:jruby
+  gem 'sqlite3', :platforms => :ruby
+  gem 'database_cleaner', '2.1.0'
+end
